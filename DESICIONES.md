@@ -1,5 +1,7 @@
+**31ENE19**
+Se agrega control de version de objetos creados en la BD en tabla CNF.VERSION_OBJETOS
 **29ENE19**
 Se decide que las fechas (mis_date) para ODS serán tomadas de los nombres de los archivos
 
-**15DIC19**
+**15ENE19**
 Las tablas stage serán creadas bajo el esquema **STG_SAT**
