@@ -1,5 +1,6 @@
 **04FEB19**
 A las nuevas tablas de alcance adicinal (13) se agrega el MIS_DATE y este se tomará del nombre del archivo
+
 **31ENE19**
 Se agrega control de version de objetos creados en la BD en tabla CNF.VERSION_OBJETOS
 **29ENE19**
