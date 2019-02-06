@@ -8,5 +8,6 @@ Se decide que las fechas (mis_date) para ODS serán tomadas de los nombres de lo
 
 **15ENE19**
 Las tablas stage serán creadas bajo el esquema **STG_SAT**
+
 **06FEB19**
 Todas las tablas relacionadas a SAT/Tarjetas deberán de crearse como **STG_SAT** y **SAT**
