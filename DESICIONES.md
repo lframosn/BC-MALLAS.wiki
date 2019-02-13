@@ -16,6 +16,7 @@
 
 **04FEB19**
 * A las nuevas tablas de alcance adicinal (13) se agrega el MIS_DATE y este se tomará del nombre del archivo
+* Todas las mallas que no tengan encabezado deberan tomar el MIS_DATE del nombre del archivo. Se realiza el cambio inicial para Autorizaciones, Titulares y Contabilidad. 
 
 **31ENE19**
 * Se agrega control de version de objetos creados en la BD en tabla CNF.VERSION_OBJETOS
