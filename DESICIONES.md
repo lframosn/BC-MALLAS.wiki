@@ -1,3 +1,7 @@
+**29MAR19**
+* Para la malla 09-LIQUIDACION DE PUNTOS-SFC-B7540412, el tipo de dato del campo TIPODATO se cambia de alfanumerico a numerico en el archivo cpy unicamente.
+  Al grabar en la tabla se vuelve a regresar a alfanumerico y se antepone el caracter '0' en el stage
+
 **13FEB19**
 * Si una malla queda como iniciada debido a algún error y luego se vuelve a reprocesar, solamente es necesario cambiar el valor a 1 en parámetros, colocar el archivo corregido o el mismo archivo dependiente sea el caso y volver a ejecutarlo??
    En caso de quedar iniciado (es decir no finalizo, por cualquier razón, no necesariamente error) se debe cambiar el 
