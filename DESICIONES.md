@@ -1,3 +1,6 @@
+**23ABR19**
+* Debido a la solicitud de leer las primeras 8 mallas con el campo de signo empaquetado, hubo que modificar manualmente los cpy de todas las tablas y cambiar los campos numericos con signo. La definicion correspondiente en el cpy es PIC 9(n)Vn. Por el cambio del signo hubo que cambiarlas a caracter.. PIC X(n). 
+
 **29MAR19**
 * Para la malla 09-LIQUIDACION DE PUNTOS-SFC-B7540412, el tipo de dato del campo TIPODATO se cambia de alfanumerico a numerico en el archivo cpy unicamente.
   Al grabar en la tabla se vuelve a regresar a alfanumerico y se antepone el caracter '0' en el stage
